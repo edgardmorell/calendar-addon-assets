@@ -1,0 +1,1 @@
+calendar-addon-assets
